@@ -1,8 +1,8 @@
 {
   "packageName": "cn.netlab.study",
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.3.0",
   "minSdk": 26,
-  "apkUrl": "https://github.com/GlitterBlizzard/App-Releases/releases/download/cn.netlab.study-v1.2.0/NetLab-1.2.0.apk",
-  "sha256": "4d03c8d3ae5d5cefce209f3963785e2b5a4f509ae1363415ade0ecadf6b35f68"
+  "apkUrl": "https://github.com/GlitterBlizzard/App-Releases/releases/download/cn.netlab.study-v1.3.0/NetLab-1.3.0.apk",
+  "sha256": "cdd9a423e3fec538ea1728c59bbe0a90f9f5675ba36d1835b0ba3a19db1b0d54"
 }
