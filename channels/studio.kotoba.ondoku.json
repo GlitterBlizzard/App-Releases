@@ -1,8 +1,8 @@
 {
   "packageName": "studio.kotoba.ondoku",
-  "versionCode": 29,
-  "versionName": "1.25",
+  "versionCode": 30,
+  "versionName": "1.25.1",
   "minSdk": 26,
-  "sha256": "f760c21c112bb7c034a7c4b25c383d0866b90ee8e649fec92e4bf96ea64c9ce9",
-  "apkUrl": "https://github.com/GlitterBlizzard/App-Releases/releases/download/studio.kotoba.ondoku-v1.25/otoyomi-1.25.apk"
+  "sha256": "53346e76f8d5bd6cb8ee0b0b38c3956308c58e9380d855e1e3c74a9c0756a7bf",
+  "apkUrl": "https://github.com/GlitterBlizzard/App-Releases/releases/download/studio.kotoba.ondoku-v1.25.1/otoyomi-1.25.1.apk"
 }
